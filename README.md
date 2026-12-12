@@ -39,7 +39,14 @@ rag-dataset-chatbot/
 ├── data/
 │   ├── college_information.pdf
 │   └── institution_courses.csv
+├── screenshots/
+│   ├── 01_home_page.png
+│   ├── 02_factual_answer.png
+│   ├── 03_paraphrased_question.png
+│   ├── 04_unsupported_question.png
+│   └── 05_retrieved_sources.png
 ├── src/
+│   ├── __init__.py
 │   ├── data_loader.py
 │   ├── preprocessing.py
 │   ├── embeddings.py
@@ -49,7 +56,6 @@ rag-dataset-chatbot/
 │   └── chatbot.py
 ├── app.py
 ├── requirements.txt
-├── .env
 ├── .gitignore
 ├── README.md
 └── test_report.md
